@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Hugging Face datasets
+data/gsm8k/
+data/squad/
+data/humaneval/
+
+# Jupyter
+.ipynb_checkpoints/
